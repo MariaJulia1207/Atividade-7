@@ -50,6 +50,9 @@ TagManager:
   - name: Player
     uniqueID: 4063264369
     locked: 0
+  - name: Front
+    uniqueID: 3627651341
+    locked: 0
   m_RenderingLayers:
   - Default
   m_MigratedRenderPipelines: []
