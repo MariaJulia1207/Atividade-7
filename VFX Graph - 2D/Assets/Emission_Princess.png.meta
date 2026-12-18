@@ -114,85 +114,7 @@ TextureImporter:
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: iOS
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
     buildTarget: Standalone
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: Android
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: VisionOS
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: tvOS
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WindowsStoreApps
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
@@ -465,8 +387,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7e471a865b0bde843bd7f9602729f40b
-      internalID: -1153550541
+      spriteID: b55091791c640eb42ac93b6c5f70f977
+      internalID: 1303251553
       vertices: []
       indices: 
       edges: []
@@ -487,8 +409,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c9e99515874d83f44887aa81f8c1ba28
-      internalID: -1456842609
+      spriteID: 5baadf679a8395a478db1700452a961e
+      internalID: 1677582439
       vertices: []
       indices: 
       edges: []
@@ -509,8 +431,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 895edf062dd88a34bb679540a63cd133
-      internalID: 791161071
+      spriteID: 96778ba73ba47b34ebedf8e7266e5472
+      internalID: -2070225870
       vertices: []
       indices: 
       edges: []
@@ -531,8 +453,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ab47bf30aff9c684e8d15cb0169865f1
-      internalID: -1449766065
+      spriteID: 3351aae3b60b5b441bf5205fdc473f0c
+      internalID: 122896276
       vertices: []
       indices: 
       edges: []
@@ -553,8 +475,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 209811b7404a8734c9e7261d5e0dedb4
-      internalID: -568251209
+      spriteID: c52a3ef9302958845a8ed900615a6596
+      internalID: -1611477736
       vertices: []
       indices: 
       edges: []
@@ -575,8 +497,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3f7031ffd9a994645a8bb2a3ffb5f8c1
-      internalID: 605776196
+      spriteID: 67fe5889a79a51b4b8d4ebb0c842a6de
+      internalID: 1322252863
       vertices: []
       indices: 
       edges: []
@@ -597,8 +519,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 99f1ec287e1d7d644ab01489fb8c2425
-      internalID: -838818631
+      spriteID: 883a1f99c22af8546a6d1e12e095e4e0
+      internalID: 1668861476
       vertices: []
       indices: 
       edges: []
@@ -619,8 +541,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0f3d394ff45b4414f91fb81cca27b2ff
-      internalID: 669570256
+      spriteID: 84b05acfbebd9c740b4cc0b098611043
+      internalID: 1043444834
       vertices: []
       indices: 
       edges: []
@@ -641,8 +563,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b5b2ca131a9686849a6dd1bd86b7d0f1
-      internalID: 1295007531
+      spriteID: c4a0f3f5eb9fda0478a8b85e6c72baab
+      internalID: -1131119841
       vertices: []
       indices: 
       edges: []
@@ -663,8 +585,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ccea01a04c78cb544be9271908ff6206
-      internalID: 153285404
+      spriteID: 9de450eb3cf52d3409874063e8837fef
+      internalID: 1350458120
       vertices: []
       indices: 
       edges: []
@@ -685,8 +607,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7e1812bcaa9c4cd4bba3f876c3b04343
-      internalID: 1111616786
+      spriteID: c104fc4f7de11c249a87a0ca15d519da
+      internalID: 553335311
       vertices: []
       indices: 
       edges: []
@@ -707,8 +629,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8de7fb9b98f0610449807440c2c1a2db
-      internalID: 1786800185
+      spriteID: 8af663ac9012ccd4abecf06fa5c2541c
+      internalID: -1785249903
       vertices: []
       indices: 
       edges: []
@@ -729,8 +651,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 52ce7d562774b6141ac12d6b9859cda7
-      internalID: 873602903
+      spriteID: e10d748bc474cb7478594bc2d83aee40
+      internalID: 2145297164
       vertices: []
       indices: 
       edges: []
@@ -751,8 +673,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e516717812b9ea74f8ae511ea0b88c7c
-      internalID: -495178962
+      spriteID: 50b324edb2c3a8d46b63df820145a637
+      internalID: -1888866220
       vertices: []
       indices: 
       edges: []
@@ -773,8 +695,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1dc60ef175c779445b5c77bbc2eee80f
-      internalID: -735585881
+      spriteID: 5e891412d4226414e96a854df27f614b
+      internalID: -1862994091
       vertices: []
       indices: 
       edges: []
@@ -795,8 +717,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: fc10369e730c72b42adc26e083aac329
-      internalID: -1353944458
+      spriteID: 45a631bedd867a34da537b5b17e4c8f3
+      internalID: 418856377
       vertices: []
       indices: 
       edges: []
@@ -817,8 +739,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5b6ae7273de2531489c9e99b8ebc8494
-      internalID: -2002553582
+      spriteID: 0c36afefe66c8994383501baf6ff33fc
+      internalID: -399047490
       vertices: []
       indices: 
       edges: []
@@ -827,7 +749,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 49fa6e1fa5a0d5d42bcc8f54282805cf
+    spriteID: 33ee4c62c7d05ed41a0b2ae0cc374fe6
     internalID: 0
     vertices: []
     indices: 
@@ -842,24 +764,24 @@ TextureImporter:
       Emission_Princess_0: 5747279491878855309
       Emission_Princess_1: 1795600507242912255
       Emission_Princess_10: -6751437325409563816
-      Emission_Princess_11: -1153550541
-      Emission_Princess_12: -1456842609
-      Emission_Princess_13: 791161071
-      Emission_Princess_14: -1449766065
-      Emission_Princess_15: -568251209
-      Emission_Princess_16: 605776196
-      Emission_Princess_17: -838818631
-      Emission_Princess_18: 669570256
-      Emission_Princess_19: 1295007531
+      Emission_Princess_11: 1303251553
+      Emission_Princess_12: 1677582439
+      Emission_Princess_13: -2070225870
+      Emission_Princess_14: 122896276
+      Emission_Princess_15: -1611477736
+      Emission_Princess_16: 1322252863
+      Emission_Princess_17: 1668861476
+      Emission_Princess_18: 1043444834
+      Emission_Princess_19: -1131119841
       Emission_Princess_2: -4749880142282232575
-      Emission_Princess_20: 153285404
-      Emission_Princess_21: 1111616786
-      Emission_Princess_22: 1786800185
-      Emission_Princess_23: 873602903
-      Emission_Princess_24: -495178962
-      Emission_Princess_25: -735585881
-      Emission_Princess_26: -1353944458
-      Emission_Princess_27: -2002553582
+      Emission_Princess_20: 1350458120
+      Emission_Princess_21: 553335311
+      Emission_Princess_22: -1785249903
+      Emission_Princess_23: 2145297164
+      Emission_Princess_24: -1888866220
+      Emission_Princess_25: -1862994091
+      Emission_Princess_26: 418856377
+      Emission_Princess_27: -399047490
       Emission_Princess_3: -8115914063740103544
       Emission_Princess_4: 8351808305036446533
       Emission_Princess_5: -1706032054655446159
