@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-public class InventoyController : MonoBehaviour
+public class InventoryController : MonoBehaviour
 {
     public GameObject inventoryPanel;
     public GameObject slotPrefab;
@@ -39,5 +39,22 @@ public class InventoyController : MonoBehaviour
                 slot.currentItem = item;
             }
         }
+    }
+
+    public bool AddItem(GameObject item)
+    {
+        foreach (Transform slotTransform in inventoryPanel.transform)
+        {
+            Slot slot = slotTransform.GetComponent<Slot>();
+            if (slot != null && slot.currentItem == null)
+            {
+                GameObject newItem = Instantiate(item, slot.transform);
+                newItem.GetComponent<RectTransform>().anchoredPosition = Vector2.zero;
+                slot.currentItem = newItem;
+                return true;
+            }
+        }
+        Debug.Log("Inventário cheio! Não há espaço para adicionar o item: " + item.name);
+        return false;
     }
 }
